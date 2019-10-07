@@ -21,6 +21,8 @@ We do our homework before starting any kind of development to make sure that we 
 ## Development 
 
 ### Branching strategy 
+
+
 ### Versioning 
 ### Code Reviews 
 ### Coding Standards 
