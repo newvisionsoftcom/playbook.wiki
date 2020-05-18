@@ -3,4 +3,8 @@
   * [SDLC](https://github.com/newvisionsoftcom/playbook/wiki/Software-Process)
     * [Java](https://github.com/newvisionsoftcom/playbook/wiki/Java-SDLC)
     * [Microsoft](https://github.com/newvisionsoftcom/playbook/wiki/Microsoft-SDLC)
+    * [JavaScript](https://github.com/newvisionsoftcom/playbook/wiki/Java-SDLC)
+    * [Pega](https://github.com/newvisionsoftcom/playbook/wiki/Microsoft-SDLC)
+    * [Mobility](https://github.com/newvisionsoftcom/playbook/wiki/Java-SDLC)
+    * [Application Maintenance and Infrastructure Support](https://github.com/newvisionsoftcom/playbook/wiki/Microsoft-SDLC)
   * [Tools](https://github.com/newvisionsoftcom/playbook/wiki/Tools)
