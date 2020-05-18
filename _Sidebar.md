@@ -1,6 +1,6 @@
 * [Home](https://github.com/newvisionsoftcom/playbook/wiki)
   * [Our-Philosphy](https://github.com/newvisionsoftcom/playbook/wiki/Our-Philosphy)
-  * [SDLC](https://github.com/newvisionsoftcom/playbook/wiki/Software-Process)
+  * [COE](https://github.com/newvisionsoftcom/playbook/wiki/Software-Process)
     * [Java](https://github.com/newvisionsoftcom/playbook/wiki/Java-SDLC)
     * [Microsoft](https://github.com/newvisionsoftcom/playbook/wiki/Microsoft-SDLC)
     * [JavaScript](https://github.com/newvisionsoftcom/playbook/wiki/Java-SDLC)
