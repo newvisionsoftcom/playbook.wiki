@@ -16,11 +16,7 @@ We do our homework before starting any kind of development to make sure that we 
 *   Are dividing the sprint correctly and only the things required for a given sprint
  
 
-## Design 
-
-## Development 
-
-### Java
+## COE
 * [Java](https://github.com/newvisionsoftcom/playbook/wiki/Java-SDLC)
 * [Microsoft](https://github.com/newvisionsoftcom/playbook/wiki/Microsoft-SDLC)
 
