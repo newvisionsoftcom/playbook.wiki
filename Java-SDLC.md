@@ -1,9 +1,8 @@
 ## Branching strategy 
 
-
-### Versioning 
-### Code Reviews 
-### Coding Standards 
+## Versioning 
+## Code Reviews 
+## Coding Standards 
 * [Java](https://google.github.io/styleguide/javaguide.html)
 * [C#](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 * [JavaScript](https://google.github.io/styleguide/jsguide.html)
@@ -18,7 +17,7 @@
 
 It doesn’t matter at what stage of lifecycle you get engaged, you need to maintain the quality             Coding, Merging, Building, Planning, Deploying, Architecting, etc 
 
-### Key Performance Indicator ( KPI's )
+## Key Performance Indicator ( KPI's )
 
 * Avg. time taken to complete the ticket 
 * No of issues identified in dev/sit/uat 
@@ -26,11 +25,11 @@ It doesn’t matter at what stage of lifecycle you get engaged, you need to main
 
 ## Deployment
 
-### CI/CD
+## CI/CD
 
-### Containerisation 
+## Containerisation 
 
-### Key Performance Indicator ( KPI's )
+## Key Performance Indicator ( KPI's )
 * Service Uptime 
 * CPU Usage 
 * Memory Usage
